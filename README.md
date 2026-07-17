@@ -71,3 +71,23 @@ Features:
 ---
 
 ## Project Structure
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Purchase Order Management
+![Purchase Order](screenshots/purchase-order.png)
+
+### Delivery Order Management
+![Delivery Order](screenshots/delivery-order.png)
+
+### Invoice Management
+![Invoice](screenshots/invoice.png)
+
+### Approval Workflow
+![Approval Workflow](screenshots/approval.png)
